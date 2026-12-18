@@ -1,6 +1,6 @@
 # Tổng Hợp Chi Tiết Kiến Thức: Thiết Kế Luận Lý Số & Vi Mạch Cơ Bản
 
-Tài liệu này tổng hợp toàn bộ kiến thức lý thuyết, công thức, quy tắc thiết kế, cú pháp Verilog HDL, quy trình công cụ FPGA (Quartus II / Vivado), bài tập thực hành và phân tích mã nguồn RTL/C từ thư mục `c:\Users\vanng\Downloads\thiết kế luận lý số` (*Khóa Vi Mạch Căn Bản* — gồm 15 buổi học, tài liệu hướng dẫn, bài tập và 6 dự án mẫu).
+Tài liệu này tổng hợp toàn bộ kiến thức lý thuyết, công thức, quy tắc thiết kế, cú pháp Verilog HDL, quy trình công cụ FPGA (Quartus II / Vivado), bài tập thực hành và phân tích mã nguồn RTL/C từ thư mục `thiết kế luận lý số` (*Khóa Vi Mạch Căn Bản* — gồm 15 buổi học, tài liệu hướng dẫn, bài tập và 6 dự án mẫu).
 
 > [!NOTE]
 > Thư mục nguồn được chia thành 4 phần (`1-001`, `1-002`, `1-003`, `1-004`) chứa slide PDF (Buổi 1–14), video bài giảng `.mp4` (Buổi 1–14), file bài tập `.docx`, hướng dẫn cài đặt/tạo project Quartus & Vivado `.pdf`, danh sách đề tài tốt nghiệp `.xlsx` và mã nguồn Verilog/C. Tài liệu này được tổng hợp từ toàn bộ slide PDF, file bài tập, tài liệu hướng dẫn và mã nguồn.
